@@ -96,10 +96,10 @@ void loop() {
 		ble.waitForOK();
 		scanstage = 0;
 		beepms(100);
-		delay(100);
+		delay(100);	
 		beepms(100);
 	}
-	if ((scanstage > 0) && ((millis() - scantime) > 1000)) {
+	if ((scanstage > 0) && ((millis() - scantime) > 6000)) {
 		digitalWrite(LASER_PIN, LOW);
 	}
 	if (scanstage) {
